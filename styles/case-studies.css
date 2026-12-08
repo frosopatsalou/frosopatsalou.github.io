@@ -51,7 +51,7 @@ a.case-card { display: block; color: inherit; text-decoration: none; }
 .case-card__caption p { font: 400 clamp(12px, .96vw, 14px) / 1.2 var(--font-body); letter-spacing: 0; }
 @media (min-width: 1600px) { .case-studies { display: grid; align-items: center; } }
 @media (max-width: 1050px) {
-  .case-studies { padding-inline: 32px; }
+  .case-studies { padding-inline: 32px; min-height: 0; }
   .case-board__grid { gap: 40px 22px; }
 }
 @media (max-width: 800px) {
